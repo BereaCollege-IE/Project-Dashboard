@@ -34,7 +34,7 @@ database. No authentication by design.
 ## Deploying
 
 ```
-cd "/Users/robsmith/Desktop/Claude Code Workbench/project-dashboard"
+cd "/Users/robsmith/Desktop/Claude Workbench/project-dashboard"
 ~/.npm-global/bin/vercel deploy --prod --yes
 ```
 
